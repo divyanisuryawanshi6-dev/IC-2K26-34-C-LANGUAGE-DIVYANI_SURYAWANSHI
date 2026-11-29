@@ -1,0 +1,21 @@
+#DIVYANI SURYAWANSHI
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int n;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if (n < 0)
+    {
+        printf("Negative number entered. Program terminated.");
+        exit(0);
+    }
+
+    printf("You entered: %d", n);
+
+    return 0;
+}
