@@ -1,4 +1,4 @@
-#DIVYANI SURYAWANSHI
+//DIVYANI SURYAWANSHI
 #include <stdio.h>
 
 union Data
