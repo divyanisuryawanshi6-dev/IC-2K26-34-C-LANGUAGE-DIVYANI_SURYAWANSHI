@@ -1,4 +1,4 @@
-#DIVYANI SURYAWNSHI
+//DIVYANI SURYAWNSHI
 #include <stdio.h>
 #include <string.h>
 
