@@ -1,4 +1,4 @@
-#DIVYANI SUEYAWANSHI
+//DIVYANI SUEYAWANSHI
 #include <stdio.h>
 
 int main()
